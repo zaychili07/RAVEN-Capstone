@@ -37,11 +37,23 @@ The reference and application distinguish the implemented synthetic readout from
 
 ## Practical limits of this verification
 
-Checks ran in Linux with Python 3.12, Streamlit 1.68.0, Plotly 7.2.0, NumPy 2.3.5, pandas 2.2.3 and NiBabel 5.4.2. Requirements pin those tested package versions. Windows launch instructions use the same Python version but were not executed on a Windows machine here.
+Checks ran in Linux with Python 3.12, Streamlit 1.68.0, Plotly 7.2.0, NumPy 2.3.5, pandas 2.2.3 and NiBabel 5.4.2. Requirements pin those tested package versions. Windows launch instructions target Python 3.13, which the user reports is working locally. This automated verification used Linux with Python 3.12; no Windows test run was performed here.
 
-A browser screenshot review could not be completed: the available Chromium wrapper had no browser binary, and the environment blocked the browser download with HTTP 403. AppTest verifies Python execution and widget behavior; it does not certify pixel-perfect browser layout. KaTeX parsing verifies mathematical rendering syntax, not final screen appearance.
+During local verification, a browser screenshot review could not be completed: the available Chromium wrapper had no browser binary, and the environment blocked the browser download with HTTP 403. AppTest verifies Python execution and widget behavior; it does not certify pixel-perfect browser layout. KaTeX parsing verifies mathematical rendering syntax, not final screen appearance. The later hosted-browser checks are recorded below.
 
-No public deployment was performed. The live analysis page can inspect a supplied 3D volume, but it does not execute the trained RAVEN provider or generate its twelve abnormality predictions.
+The local verification described above was completed before public deployment. Current deployment details are recorded in `DEPLOYMENT.md`. The live analysis page can inspect a supplied 3D volume, but it does not execute the trained RAVEN provider or generate its twelve abnormality predictions.
+
+## Hosted deployment check — December 10, 2026
+
+The public app at https://raven-capstone.streamlit.app/ was inspected on **December 10, 2026 (America/New_York)**. The source repository is https://github.com/zaychili07/RAVEN-Capstone; the initial application commit was `5eaefdc8eeee084f5fafa9e395c888e35f1d6c01`.
+
+- Streamlit installation/startup reported **Python 3.13.18**. The Share settings had **Public** checked.
+- The homepage, rendered mathematical equations, owner-reported **0.549** competition result and D16 bar chart were viewed.
+- Built-in Volume Analysis completed and displayed **702,464 voxels**, mean **0.099453**, and population standard deviation **0.17376**, along with its histogram, spatial pooling and Haar results. These are the displayed values for the synthetic demonstration.
+- Changing the selected slice from **28 to 29** succeeded. Two-dimensional charts were viewed.
+- The inspection browser did not support WebGL, so three-dimensional rendering was not verified there. This is a limitation of that browser check.
+
+This hosted check verifies the observed startup, pages and interactions. It is not a rerun of the 17-method automated suite under Python 3.13. No user or patient scans were uploaded, and no trained RAVEN inference or new model-performance evaluation was performed.
 
 ## Reproduce the checks
 

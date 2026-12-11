@@ -1,4 +1,4 @@
-# Publish RAVEN on Streamlit Community Cloud
+# RAVEN on Streamlit Community Cloud
 
 ## Repository contents
 
@@ -6,14 +6,16 @@ Use this deployment folder as the repository root. It includes the complete app 
 
 ## Deployment settings
 
-- Proposed repository name: RAVEN-Capstone (the repository has not yet been created).
+- Repository: https://github.com/zaychili07/RAVEN-Capstone
+- Public app: https://raven-capstone.streamlit.app/
+- Initial application commit: `5eaefdc8eeee084f5fafa9e395c888e35f1d6c01`.
 - Branch: main.
 - Entrypoint: app.py.
 - Python version: 3.13, selected in Advanced settings.
 - Secrets: none required by this application.
 - Host: https://share.streamlit.io/
 
-After the source is in GitHub, choose Create app, select the repository, branch and entrypoint, set Python 3.13, then deploy. A live URL exists only after Streamlit confirms successful deployment.
+Deployment and public visibility were verified on **December 10, 2026 (America/New_York)**. Streamlit's installation/startup reported **Python 3.13.18**, and its Share settings had **Public** checked. The homepage, rendered mathematics, results and built-in Volume Analysis were inspected successfully. Detailed observations and the browser's WebGL limitation are recorded in `docs/VERIFICATION.md`.
 
 ## Public-service changes
 

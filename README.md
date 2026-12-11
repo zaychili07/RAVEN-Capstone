@@ -65,13 +65,13 @@ The project source register is in `data/presentation.json`; exact aggregate valu
 
 The archive search indexed 2,408 RAVEN file records, including repeated versions. Thirteen archived PDFs produced twelve unique byte contents, 122 pages, and 226,171 extracted characters. Selected primary records were read and reconciled; this is not a claim that all file versions or every past chat were audited.
 
-## Host it on Streamlit Community Cloud
+## Public deployment
 
-The prepared app can be hosted using a GitHub repository containing these files, with **app.py** as the entrypoint and Python 3.13 selected in the deployment settings. Do not upload the separate private archive-extraction bundle as part of the public app.
+The app is publicly available at [raven-capstone.streamlit.app](https://raven-capstone.streamlit.app/). Its source is [zaychili07/RAVEN-Capstone](https://github.com/zaychili07/RAVEN-Capstone), branch **main**, with **app.py** as the entrypoint and **Python 3.13** configured on Streamlit Community Cloud. The separate private archive-extraction bundle is not part of the public repository.
 
 See the official guide: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app
 
-No public deployment was made while preparing this package. Historical RAVEN publication and validation decisions remain part of the project record.
+Public visibility and live operation were verified on **December 10, 2026 (America/New_York)**. See `DEPLOYMENT.md` and `docs/VERIFICATION.md` for the observed check scope. Historical RAVEN publication and validation decisions remain part of the project record.
 
 ## Verification
 
