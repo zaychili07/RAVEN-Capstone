@@ -1,0 +1,12 @@
+stage,experiment,disposition,completed_scope,important_limit
+D3,Public-example equivalence,PASS,Three public example studies; unchanged R4 prediction-path equivalence,No hidden-test qualification or new AUC
+D5,Native MRI / CPU transform,PASS,Nine geometry-supported resource cases reconstructed and transformed,No GPU or classification accuracy
+D8,Physical-coordinate interpolation,NO DEMONSTRATED GAIN,Two geometry-HOLD series; source-aware interpolation had slightly worse matched MAE,Two series; sparse stored-value endpoint
+D9,Frozen model GPU execution,PASS,Nine cases; 54 real model forwards; complete 12-target scores,No target labels or AUC
+D11,Source & exposure index,PLANNING COMPLETE,"4,407 archived study identities; 58 direct reference studies",Not patient-identity or training enrollment certification
+D12,Native trainable architecture,SYNTHETIC PASS,"97,981-parameter 3D model; synthetic GPU forward/backward/optimizer",No MRI training or clinical result
+D13,Native streaming tiles,PASS,"Nine cases and 20,000 tiles with globally consistent masks",No model updates
+D14,Native reconstruction gradients,PASS,"20,000 forward/backward calls across nine cases, parameters fixed",Not a learning result
+D15,Unsupervised pilot,COMPLETED / MIXED,81 bounded MRI reconstruction updates across seeds and controls,Pathology head not trained; no target AUC
+D16,Frozen-encoder pathology readout,NO DEMONSTRATED GAIN,58 exposed labeled studies; pretrained Huber below fresh 48-feature ridge readout,"Developmental comparison, not fresh generalization"
+R5,Kaggle competition submission,PUBLIC SCORE,Owner-reported public macro-AUC 0.549,Private AUC not verified here

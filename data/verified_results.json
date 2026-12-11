@@ -1,0 +1,319 @@
+{
+  "purpose": "Historical presentation of existing RAVEN results; no new evaluation performed",
+  "warning": "Do not plot different cohorts and predictors as a single leaderboard improvement curve.",
+  "stages": [
+    {
+      "stage": "P19",
+      "date": "2026-10-12",
+      "type": "exposed_development",
+      "n_studies": 58,
+      "n_targets": 12,
+      "fold_sizes": [
+        20,
+        19,
+        19
+      ],
+      "control_primary_macro_auc": 0.525380234,
+      "candidate_primary_macro_auc": 0.532180964,
+      "primary_delta": 0.00680073,
+      "control_pooled_oof_auc": 0.510361746,
+      "candidate_pooled_oof_auc": 0.518704853,
+      "primary_ci_95": [
+        -0.013719558,
+        0.027095791
+      ],
+      "primary_ci_status": "POST_RESULT_SUPPLEMENTARY_NOT_PRECOMMITTED",
+      "primary_bootstrap_valid": 808,
+      "primary_bootstrap_invalid": 192,
+      "secondary_ci_95": [
+        -0.01234005,
+        0.032327997
+      ],
+      "secondary_bootstrap_valid": 1000,
+      "adopted": false,
+      "interpretation": "Small mixed ranking-loss gain; two folds declined; SHADOW retained",
+      "source_file_id": "file_000000002ba4822fa9931ad52cd36e6d",
+      "library_file_id": "libfile_5be7672351748191af92a40d023ac188"
+    },
+    {
+      "stage": "P21",
+      "date": "2026-10-12",
+      "type": "exposed_development",
+      "n_studies": 58,
+      "n_targets": 12,
+      "fold_sizes": [
+        20,
+        19,
+        19
+      ],
+      "control_primary_macro_auc": 0.525380234,
+      "candidate_primary_macro_auc": 0.52073945,
+      "primary_delta": -0.004640784,
+      "control_pooled_oof_auc": 0.510361746,
+      "candidate_pooled_oof_auc": 0.508961789,
+      "primary_ci_95": [
+        -0.02946000424,
+        0.01847002019
+      ],
+      "primary_bootstrap_valid": 811,
+      "primary_bootstrap_invalid": 189,
+      "adopted": false,
+      "interpretation": "More direct model-ready grid support; no discrimination gain",
+      "source_file_id": "file_000000007e7881f58de49bc793f1959f",
+      "library_file_id": "libfile_814b556ef40c819190a9db7c86f96f5d"
+    },
+    {
+      "stage": "P22",
+      "date": "2026-10-12",
+      "type": "TRAIN_ONLY_DIAGNOSTIC",
+      "n_studies": 58,
+      "train_complement_sizes": [
+        38,
+        39,
+        39
+      ],
+      "control_train_auc": 0.608977793,
+      "candidate_train_auc": 0.777670573,
+      "permuted_train_auc_mean": 0.761577226,
+      "held_out_auc": null,
+      "adopted": false,
+      "interpretation": "In-sample fit improves; permuted-label control also fits highly; not held-out discrimination",
+      "source_file_id": "file_00000000b46882109e4b00f7f97c9023",
+      "library_file_id": "libfile_96e0750e2c8481918f69dc65316a6aec"
+    },
+    {
+      "stage": "P23",
+      "date": "2026-10-12",
+      "type": "exposed_development",
+      "n_studies": 58,
+      "n_targets": 12,
+      "fold_sizes": [
+        20,
+        19,
+        19
+      ],
+      "control_primary_macro_auc": 0.5253802338728809,
+      "candidate_primary_macro_auc": 0.5471183692170212,
+      "primary_delta": 0.0217381353441403,
+      "control_pooled_oof_auc": 0.5103617455224527,
+      "candidate_pooled_oof_auc": 0.5342249648683558,
+      "primary_ci_95": [
+        -0.0378197409,
+        0.0904491794
+      ],
+      "primary_bootstrap_valid": 811,
+      "primary_bootstrap_invalid": 189,
+      "adopted": false,
+      "target_means_improved": 8,
+      "target_means_declined": 4,
+      "interpretation": "Mixed exposed-reference gain; ACL regression; no independent improvement established",
+      "source_file_id": "file_00000000759c820d8c02fd10cfab2dd2",
+      "library_file_id": "libfile_69b625b511608191894396596fec9086"
+    },
+    {
+      "stage": "R5",
+      "date": "2026-10-22",
+      "type": "OWNER_REPORTED_EXTERNAL_PUBLIC_LEADERBOARD",
+      "submission_id": "57511924",
+      "macro_roc_auc": 0.549,
+      "n_targets": 12,
+      "n_scored_studies": null,
+      "private_macro_auc": null,
+      "independently_queried_this_task": false,
+      "interpretation": "Public twelve-target macro ROC-AUC; not accuracy; private score not documented",
+      "source_file_id": "file_000000008e3481f698c1842287254e65",
+      "library_file_id": "libfile_9d411b438c088191a69d4e4e8f3a7747"
+    },
+    {
+      "stage": "D16",
+      "date": "2026-10-22",
+      "type": "exposed_development",
+      "n_studies": 58,
+      "n_targets": 12,
+      "fold_sizes": [
+        20,
+        19,
+        19
+      ],
+      "train_complement_sizes": [
+        38,
+        39,
+        39
+      ],
+      "n_seeds": 3,
+      "feature_dimensions": 48,
+      "ridge_lambda": 1,
+      "aggregation": "Arithmetic mean of three seeds' scores; then target AUC per fold; unweighted mean over 12 targets and 3 folds",
+      "control_primary_macro_auc": 0.578772247065752,
+      "candidate_primary_macro_auc": 0.5665508833033343,
+      "primary_delta": -0.01222136376241778,
+      "control_pooled_oof_auc": 0.566836350184994,
+      "candidate_pooled_oof_auc": 0.5512133453404328,
+      "shuffled_huber_primary_reported_9dp": 0.556617673,
+      "mse_primary_reported_9dp": 0.568478247,
+      "primary_ci_95": [
+        -0.06242112978539063,
+        0.033982225007654
+      ],
+      "primary_bootstrap_valid": 797,
+      "primary_bootstrap_invalid": 203,
+      "patient_independence": "UNKNOWN",
+      "adopted": false,
+      "target_means_improved": 6,
+      "target_means_declined": 6,
+      "interpretation": "No primary Huber pretraining gain; all pretrained treatment point estimates below fresh on both endpoints",
+      "source_file_id": "file_00000000f55481f68781a62c6b874cf1",
+      "library_file_id": "libfile_78f546165af08191bcdc3959c726865b"
+    },
+    {
+      "stage": "R6_v0.1.2",
+      "date": "2026-10-22",
+      "type": "REPAIR_LOCAL_QUALIFICATION",
+      "macro_roc_auc": null,
+      "interpretation": "Exact output filename repair after failed Kaggle attempt; local tests do not establish external result",
+      "source_file_id": "file_00000000f8ec81f69b2ec1bcf90a7a91",
+      "library_file_id": "libfile_1052b8be980c81918ef1dad2f7157f0a"
+    }
+  ],
+  "d16_target_results": [
+    {
+      "delta": -0.13289141414141414,
+      "fresh_equal_fold_AUC": 0.6256313131313131,
+      "fresh_pooled_AUC": 0.6139705882352942,
+      "negative_studies": 34,
+      "positive_studies": 24,
+      "pretrained_Huber_equal_fold_AUC": 0.492739898989899,
+      "pretrained_Huber_pooled_AUC": 0.5049019607843137,
+      "target": "ACL"
+    },
+    {
+      "delta": -0.2173202614379085,
+      "fresh_equal_fold_AUC": 0.6535947712418301,
+      "fresh_pooled_AUC": 0.6507936507936508,
+      "negative_studies": 49,
+      "positive_studies": 9,
+      "pretrained_Huber_equal_fold_AUC": 0.4362745098039216,
+      "pretrained_Huber_pooled_AUC": 0.39909297052154197,
+      "target": "MCL"
+    },
+    {
+      "delta": -0.019023569023569165,
+      "fresh_equal_fold_AUC": 0.7104377104377105,
+      "fresh_pooled_AUC": 0.6490384615384616,
+      "negative_studies": 32,
+      "positive_studies": 26,
+      "pretrained_Huber_equal_fold_AUC": 0.6914141414141414,
+      "pretrained_Huber_pooled_AUC": 0.65625,
+      "target": "Medial Meniscus"
+    },
+    {
+      "delta": 0.05988455988455982,
+      "fresh_equal_fold_AUC": 0.45675505050505055,
+      "fresh_pooled_AUC": 0.4372670807453416,
+      "negative_studies": 35,
+      "positive_studies": 23,
+      "pretrained_Huber_equal_fold_AUC": 0.5166396103896104,
+      "pretrained_Huber_pooled_AUC": 0.5006211180124224,
+      "target": "Lateral Meniscus"
+    },
+    {
+      "delta": 0.15111111111111108,
+      "fresh_equal_fold_AUC": 0.5692063492063492,
+      "fresh_pooled_AUC": 0.5751937984496124,
+      "negative_studies": 43,
+      "positive_studies": 15,
+      "pretrained_Huber_equal_fold_AUC": 0.7203174603174602,
+      "pretrained_Huber_pooled_AUC": 0.7054263565891473,
+      "target": "Medial OA"
+    },
+    {
+      "delta": -0.004166666666666652,
+      "fresh_equal_fold_AUC": 0.6600694444444445,
+      "fresh_pooled_AUC": 0.6692456479690522,
+      "negative_studies": 47,
+      "positive_studies": 11,
+      "pretrained_Huber_equal_fold_AUC": 0.6559027777777778,
+      "pretrained_Huber_pooled_AUC": 0.5957446808510638,
+      "target": "Lateral OA"
+    },
+    {
+      "delta": 0.015873015873015928,
+      "fresh_equal_fold_AUC": 0.6089743589743589,
+      "fresh_pooled_AUC": 0.5933075933075933,
+      "negative_studies": 37,
+      "positive_studies": 21,
+      "pretrained_Huber_equal_fold_AUC": 0.6248473748473748,
+      "pretrained_Huber_pooled_AUC": 0.6113256113256114,
+      "target": "PF OA"
+    },
+    {
+      "delta": 0.103670634920635,
+      "fresh_equal_fold_AUC": 0.4355609668109668,
+      "fresh_pooled_AUC": 0.4322981366459627,
+      "negative_studies": 23,
+      "positive_studies": 35,
+      "pretrained_Huber_equal_fold_AUC": 0.5392316017316018,
+      "pretrained_Huber_pooled_AUC": 0.5329192546583851,
+      "target": "Effusion"
+    },
+    {
+      "delta": -0.18787878787878787,
+      "fresh_equal_fold_AUC": 0.7801346801346801,
+      "fresh_pooled_AUC": 0.7395459976105138,
+      "negative_studies": 31,
+      "positive_studies": 27,
+      "pretrained_Huber_equal_fold_AUC": 0.5922558922558923,
+      "pretrained_Huber_pooled_AUC": 0.5913978494623656,
+      "target": "Synovitis"
+    },
+    {
+      "delta": 0.09965277777777781,
+      "fresh_equal_fold_AUC": 0.4305555555555556,
+      "fresh_pooled_AUC": 0.41847826086956524,
+      "negative_studies": 46,
+      "positive_studies": 12,
+      "pretrained_Huber_equal_fold_AUC": 0.5302083333333334,
+      "pretrained_Huber_pooled_AUC": 0.5,
+      "target": "Baker's"
+    },
+    {
+      "delta": 0.0433455433455433,
+      "fresh_equal_fold_AUC": 0.5097680097680097,
+      "fresh_pooled_AUC": 0.5006747638326585,
+      "negative_studies": 39,
+      "positive_studies": 19,
+      "pretrained_Huber_equal_fold_AUC": 0.553113553113553,
+      "pretrained_Huber_pooled_AUC": 0.5641025641025641,
+      "target": "Contusion"
+    },
+    {
+      "delta": -0.05891330891330887,
+      "fresh_equal_fold_AUC": 0.5045787545787546,
+      "fresh_pooled_AUC": 0.5222222222222223,
+      "negative_studies": 40,
+      "positive_studies": 18,
+      "pretrained_Huber_equal_fold_AUC": 0.4456654456654457,
+      "pretrained_Huber_pooled_AUC": 0.4527777777777778,
+      "target": "Fracture"
+    }
+  ],
+  "d16_targets_source": {
+    "name": "RAVEN_R4_D16_VERIFIED_TARGET_COMPARISON_20261022.json",
+    "file_id": "file_00000000da1881f6ba05cf4b6b1006a1",
+    "library_file_id": "libfile_188bc64adde0819197bfc6168e0baccc"
+  },
+  "latest_general_report": {
+    "date": "2026-10-30",
+    "new_independent_test_auc": null,
+    "status": "NOT_MEASURED_IN_REVIEWED_SNAPSHOT",
+    "source_file_id": "file_000000003908820996dc12f425b85a70",
+    "library_file_id": "libfile_e07e92157f088191bc3d9b63b15e5425"
+  },
+  "statistical_limits": [
+    "Historical 58-study reference repeatedly influenced development",
+    "Study-level split does not establish patient independence",
+    "Bootstrap intervals condition on fixed predictions and omit retraining variability",
+    "Undefined one-class draws counted, not replaced with zero or available-target averages",
+    "Twelve label scores may co-occur and are not assumed statistically independent"
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "project": "RAVEN mathematics capstone presentation",
+  "prepared_for": "Isaiah Washington",
+  "prepared_date_America_New_York": "2026-12-10",
+  "entrypoint": "app.py",
+  "chapters": 10,
+  "mathematical_exhibits": 6,
+  "live_volume_analysis": [
+    "npy",
+    "npz",
+    "nii",
+    "nii.gz"
+  ],
+  "trained_raven_inference_included": false,
+  "historical_results_recomputed": false,
+  "patient_scans_included": false,
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 64,
+      "sha256": "32c324b83ded811fc6b67dd13262dca0d3bd41cce8fa1be37a9f37a14ba91c61"
+    },
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 220,
+      "sha256": "9490a2632e3d85b760a4a48bdbd3e03e184f7bfffc4cf175c6251e0b028c200d"
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "bytes": 1383,
+      "sha256": "98e89f8163735e985222953f539ad532dd3e875b5a477579196a781207807943"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5900,
+      "sha256": "c22f1a793165cfc4def2f29ee21a60e445a519eba1334d481eec8169ddbf046c"
+    },
+    {
+      "path": "RUN_LOCAL.ps1",
+      "bytes": 559,
+      "sha256": "fdd440211f5d009a2d07e3f8601a07ef949adf5a43a25bbd27bb6c8ba4b90d56"
+    },
+    {
+      "path": "app.py",
+      "bytes": 37714,
+      "sha256": "ac21009198b43d2f406e853660bcb8894ba8d3e03648924a68a5ffc37195cc69"
+    },
+    {
+      "path": "assets/style.html",
+      "bytes": 1884,
+      "sha256": "851da14987c61707e9c00b4af0d9d985d61e90ec981fc1d267b3bf85a2640a41"
+    },
+    {
+      "path": "data/d16_target_results.csv",
+      "bytes": 998,
+      "sha256": "963f675ee5a2e6ad0dfe70893a53db4db6f53e7eaa4dd8a9a9953a2fcaea146f"
+    },
+    {
+      "path": "data/presentation.json",
+      "bytes": 20947,
+      "sha256": "175ed0f2ab0b501b53a186cca033f321e5847a919c8f5ab7ade47807d70416ac"
+    },
+    {
+      "path": "data/public_metrics.json",
+      "bytes": 2964,
+      "sha256": "a986f5de53f475234ec61f1dd29a1213151b5b72d097b5c2b21818dd5dae0970"
+    },
+    {
+      "path": "data/stage_evidence.csv",
+      "bytes": 1677,
+      "sha256": "ccf49b0d1081431c28134bbf1a0bb1226a80ddb4039785d6db03d95c2a59382a"
+    },
+    {
+      "path": "data/verified_results.json",
+      "bytes": 11248,
+      "sha256": "dde13ccd60e75a778f4d22379461ac1167de0afd8f0bcb8b6b0ae40c64761f58"
+    },
+    {
+      "path": "docs/PRESENTER_NOTES.md",
+      "bytes": 10415,
+      "sha256": "75787936b6ad07f23959f8d7fbbd02552d60d75532aab459f74d566f3485c1ff"
+    },
+    {
+      "path": "docs/VERIFICATION.md",
+      "bytes": 4873,
+      "sha256": "59e98712d4a57fbe08ea57778f32f6668afce4fd0cda072a176f5b56ae08fa0a"
+    },
+    {
+      "path": "illustrations.py",
+      "bytes": 9912,
+      "sha256": "1ef22e122ef2bb6d8aa196c87557acbf6dace887c0396cf48e825708cdc71f16"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 75,
+      "sha256": "7f5bfc6e7c23763f2b9b6e27f8c6e40237967d681caae5432c87b85351f54b07"
+    },
+    {
+      "path": "synthetic_phantom.py",
+      "bytes": 2712,
+      "sha256": "6964cca19ec466cd55676ac683d3e58e415648e79a9f678cbf95245999226297"
+    },
+    {
+      "path": "tests/test_illustrations.py",
+      "bytes": 5641,
+      "sha256": "9f5b96f0176bf8d8c5890a32e6d7a1b1221b9e7fc6bf6856a9ddd69e864325f8"
+    },
+    {
+      "path": "tests/test_presentation.py",
+      "bytes": 3261,
+      "sha256": "7da2f343cce1ddbe680757df8269caddcd01a26ae900cd25fac7e3dee31a9636"
+    },
+    {
+      "path": "tests/test_volume_analysis.py",
+      "bytes": 7397,
+      "sha256": "5362738f30f9d0e2d9fdf9cdcd2c55ca8635ea0d72dee4956994185cae1834c3"
+    },
+    {
+      "path": "volume_analysis.py",
+      "bytes": 23867,
+      "sha256": "4b16179af53220cea8b332299861d06953708e3b3fdb0ce2d1bcc83fad229c71"
+    },
+    {
+      "path": "volume_page.py",
+      "bytes": 12691,
+      "sha256": "0bb10215284cb4516998693be576b7e2848873c8b221ebf4465f4e06134f3b0a"
+    }
+  ],
+  "deployment_profile": "public_volume_limits",
+  "target_python": "3.13",
+  "upload_limit_mb": 32,
+  "decoded_array_limit_bytes": 67108864,
+  "decoded_voxel_limit": 16000000,
+  "slice_preview_max_pixels_per_axis": 512,
+  "full_volume_statistics_preserved": true,
+  "verification": {
+    "tests_passed": 17,
+    "single_complete_suite_run": true,
+    "test_runtime_python": "3.12",
+    "test_seconds": 3.505
+  },
+  "deployment_target": "Streamlit Community Cloud",
+  "deployment_python": "3.13"
+}

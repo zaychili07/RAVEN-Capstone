@@ -1,0 +1,84 @@
+{
+  "project": "RAVEN — Radiologic Analysis of Volumetric Evidence Network",
+  "project_status": "Research prototype; not a medical device",
+  "snapshot_date": "2026-10-22",
+  "published_draft_date": "2026-10-30",
+  "mission_goal_strictly_greater_than": 0.98,
+  "kaggle_public": {
+    "score": 0.549,
+    "score_type": "public macro ROC-AUC",
+    "reported_date": "2026-10-22",
+    "private_score": null,
+    "basis": "Owner-shared authenticated Kaggle CLI result; not independently queried by this public demo"
+  },
+  "p23": {
+    "type": "Previously exposed development reference; separately fitted fold models, not Kaggle scoring",
+    "n_reference_studies": 58,
+    "control_equal_fold_macro": 0.5253802338728809,
+    "candidate_equal_fold_macro": 0.5471183692170212,
+    "control_pooled_oof_macro": 0.5103617455224527,
+    "candidate_pooled_oof_macro": 0.5342249648683558,
+    "adopted": false
+  },
+  "d16": {
+    "type": "Exposed 58-study development comparison; different data and predictors from Kaggle",
+    "n_reference_studies": 58,
+    "fold_sizes": [
+      20,
+      19,
+      19
+    ],
+    "bootstrap_resamples": 1000,
+    "bootstrap_valid": 797,
+    "bootstrap_invalid": 203,
+    "primary_difference_Huber_minus_fresh": -0.01222136376241778,
+    "bootstrap_ci_95": [
+      -0.06242113,
+      0.03398223
+    ],
+    "seed_averaged": {
+      "RANDOM_NO_PRETRAIN": {
+        "equal_fold_macro": 0.578772247065752,
+        "pooled_oof_macro": 0.566836350184994
+      },
+      "SOURCE_HUBER": {
+        "equal_fold_macro": 0.5665508833033343,
+        "pooled_oof_macro": 0.5512133453404328
+      },
+      "VISIBLE_SHUFFLE_HUBER": {
+        "equal_fold_macro": 0.5566176725643638,
+        "pooled_oof_macro": 0.5387536450024596
+      },
+      "SOURCE_MSE": {
+        "equal_fold_macro": 0.5684782471976099,
+        "pooled_oof_macro": 0.550271558020793
+      }
+    },
+    "adopted": false
+  },
+  "source_history": {
+    "archive_studies": 4407,
+    "reference_studies": 58,
+    "other_without_direct_target_vectors": 4349,
+    "nonreference_pretraining_screen": 4348,
+    "training_screen_enrolled": 0,
+    "patient_independence": "UNKNOWN"
+  },
+  "technical": {
+    "d9_local_gpu_cases": 9,
+    "d9_model_forwards": 54,
+    "d13_native_tile_cores": 20000,
+    "d14_fwd_bwd_calls": 20000,
+    "d15_unsupervised_updates": 81,
+    "d16_frozen_encoders": 12,
+    "d16_readout_fits": 36
+  },
+  "public_integrity": "This publication package contains aggregate outcomes and a wholly synthetic mathematical phantom, with no individual study identifiers, images, reports, raw labels, trained weights or per-study features.",
+  "new_independent_test": {
+    "macro_roc_auc": null,
+    "evaluation_status": "NOT_MEASURED",
+    "requires": "New independently qualified target labels, predictions, and separation from all model fitting/selection",
+    "kaggle_hidden_test_ground_truth_available_to_public_demo": false,
+    "model_backed_demo_available": false
+  }
+}

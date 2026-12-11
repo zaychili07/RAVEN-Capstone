@@ -1,0 +1,448 @@
+{
+  "coverage_summary": "The archive search indexed 2,408 distinct RAVEN file records, including repeated versions. Thirteen RAVEN-titled PDFs were recovered: twelve distinct byte contents, 122 unique pages, and 226,171 extracted text characters. The presentation uses selected primary experiment records, the founding and consolidated charters, archived conversation passages, recent-chat retrieval, and the earlier CIOS and RAVEN showcase packages. It is a reconstruction of the accessible record, not a claim that every file version was audited or that every past chat was retrievable.",
+  "target_families": [
+    {
+      "Family": "Ligament",
+      "Targets": "ACL; MCL"
+    },
+    {
+      "Family": "Meniscal",
+      "Targets": "Medial Meniscus; Lateral Meniscus"
+    },
+    {
+      "Family": "Degenerative",
+      "Targets": "Medial OA; Lateral OA; PF OA"
+    },
+    {
+      "Family": "Fluid / inflammatory",
+      "Targets": "Effusion; Synovitis; Baker’s"
+    },
+    {
+      "Family": "Osseous / traumatic",
+      "Targets": "Contusion; Fracture"
+    }
+  ],
+  "offices": [
+    {
+      "ID": "I01",
+      "Responsibility": "Label Evidence Integrity"
+    },
+    {
+      "ID": "I02",
+      "Responsibility": "Study Integrity Intelligence"
+    },
+    {
+      "ID": "I03",
+      "Responsibility": "3D Reconstruction Intelligence"
+    },
+    {
+      "ID": "I04",
+      "Responsibility": "Acquisition Intelligence"
+    },
+    {
+      "ID": "I05",
+      "Responsibility": "Sequence-Specific Observation Intelligence"
+    },
+    {
+      "ID": "I06",
+      "Responsibility": "Cross-Series Relationship Intelligence"
+    },
+    {
+      "ID": "I07",
+      "Responsibility": "Spatial Evidence Intelligence"
+    },
+    {
+      "ID": "I08",
+      "Responsibility": "Regional Structural Observation Intelligence"
+    },
+    {
+      "ID": "I09",
+      "Responsibility": "Multi-Series Integration Intelligence"
+    },
+    {
+      "ID": "I10",
+      "Responsibility": "Abnormality Observation Intelligence"
+    },
+    {
+      "ID": "I11",
+      "Responsibility": "Agreement / Contradiction Intelligence"
+    },
+    {
+      "ID": "I12",
+      "Responsibility": "Uncertainty / Reliability Intelligence"
+    },
+    {
+      "ID": "I13",
+      "Responsibility": "Residual Observation Intelligence"
+    },
+    {
+      "ID": "I14",
+      "Responsibility": "Anatomical Observation Intelligence"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "6 August 2026",
+      "stage": "Founding",
+      "title": "Define the scientific object",
+      "body": "The initialization charter established RAVEN as the Radiologic Analysis of Volumetric Evidence Network within Project Sixth Sense, with knee MRI as its first proving ground.",
+      "meaning": "Founding principle: reconstruct the evidence before judging what it means."
+    },
+    {
+      "date": "August 2026",
+      "stage": "Structural EDA",
+      "title": "Let the data constrain the architecture",
+      "body": "The early census found 4,407 studies and 24,371 series. Studies contained 3–14 series, with a median of five. Repeated coarse descriptors did not uniquely identify acquisitions.",
+      "meaning": "Variable study composition, source identity, physical geometry, and missing supervision became explicit design requirements."
+    },
+    {
+      "date": "August–September 2026",
+      "stage": "Geometry and integrity",
+      "title": "Test what a volume actually represents",
+      "body": "The work examined physical ordering, native intensity semantics, registration, FOV matching, gradients, and MIND-style self-similarity. Some witnesses agreed; others exposed different failure modes.",
+      "meaning": "Successful decoding or optimization did not establish alignment or biological correctness."
+    },
+    {
+      "date": "24 September 2026",
+      "stage": "Consolidated charter",
+      "title": "Separate scientific responsibilities",
+      "body": "The consolidated charter distinguished source reconstruction, acquisition context, representation, observation, target evidence, uncertainty, and serialization. Providers remained replaceable components.",
+      "meaning": "The charter defined responsibilities; it did not assert that every planned layer was trained or deployed."
+    },
+    {
+      "date": "3–8 October 2026",
+      "stage": "Native mathematics",
+      "title": "Investigate information loss and evidence attribution",
+      "body": "A synthetic-tested readout combined fractional equal-volume pooling, Haar coefficients, and low-rank pair interactions. Report-evidence tests and their corrections motivated the A2 precision-calculus proposal.",
+      "meaning": "Prototype, diagnostic, and shadow-proposal statuses remain attached to these methods.",
+      "research_only": true
+    },
+    {
+      "date": "12 October 2026",
+      "stage": "Development experiments",
+      "title": "Separate fitting capacity from held-out behavior",
+      "body": "P19 tested ranking loss, P21 extended native input support, P22 tested a fitted readout on training data, and P23 evaluated the frozen readout on exposed outer folds.",
+      "meaning": "The results were mixed. High training scores and increased input support did not establish independent predictive gains."
+    },
+    {
+      "date": "October 2026",
+      "stage": "Corpus qualification",
+      "title": "Make technical failures visible",
+      "body": "The P31 sequence completed 36 decoding shards and reported 819,076 of 819,078 native-readable instances, with two retained holds. Later identity challenges tested whether study–series–instance evidence remained bound together.",
+      "meaning": "Decoding completion was not whole-corpus physical reconstruction, a new training authorization, or a diagnostic AUC."
+    },
+    {
+      "date": "21–22 October 2026",
+      "stage": "Source learning and readout",
+      "title": "Test the downstream value of pretraining",
+      "body": "D15 completed 81 reconstruction updates. D16 froze twelve encoders, fitted 36 ridge readouts, and compared four treatments on the historical 58-study reference.",
+      "meaning": "The Huber-pretrained arm did not outperform the matched fresh-encoder control."
+    },
+    {
+      "date": "22 October 2026",
+      "stage": "Competition result",
+      "title": "Record the external score separately",
+      "body": "The archived score guide records the owner-reported R5 public macro ROC-AUC of 0.549. R6 later underwent an output-filename repair, without a new scored result in the recovered repair record.",
+      "meaning": "A competition score, a developmental score, and a successful runtime repair are different results."
+    },
+    {
+      "date": "5–7 November 2026",
+      "stage": "External-data investigation",
+      "title": "Reconstruct volumes and examine label feasibility",
+      "body": "The recorded OAI pilot assembled twelve volumes from 913 slices and preserved four orthogonal singletons. The endpoint protocol described 600 baseline assessments while keeping clinical label rules unapproved.",
+      "meaning": "The recovered record contains no later independent diagnostic AUC."
+    }
+  ],
+  "technical_results": [
+    {
+      "value": "36 / 36",
+      "title": "P31 decoding shards",
+      "meaning": "The completion record reported 819,076 of 819,078 native-readable instances, with two retained holds.",
+      "limit": "This is decoding progress. It does not establish qualified physical reconstruction across the corpus or a new diagnostic score."
+    },
+    {
+      "value": "54",
+      "title": "D9 measured model forwards",
+      "meaning": "The archived retrospective reports the frozen three-model ensemble executing on nine selected geometry-supported stress cases.",
+      "limit": "Successful bounded GPU execution is not an independent accuracy evaluation."
+    },
+    {
+      "value": "81",
+      "title": "D15 reconstruction optimizer updates",
+      "meaning": "Three seeds × three active arms × nine series completed the source-learning pilot.",
+      "limit": "The classification head had zero forwards and zero updates. D15 did not measure pathology AUC."
+    },
+    {
+      "value": "12 / 12",
+      "title": "OAI pilot volume stacks",
+      "meaning": "The November 5 user-pasted execution output reported PASS_STACK for all twelve volumes: 913 assembled slices, four preserved orthogonal singletons, 917 original instances.",
+      "limit": "This was an in-memory pilot. It did not establish reader-specific image provenance or diagnostic validity."
+    },
+    {
+      "value": "2 / 2",
+      "title": "OAI knee–visit metadata links",
+      "meaning": "The user-pasted P4A output reported two uniquely linked knees and twelve MRI metadata matches.",
+      "limit": "The declared result was metadata-link-only; assessment-specific image-reference barcodes were absent."
+    }
+  ],
+  "lessons": [
+    {
+      "title": "Physical reconstruction and spatial agreement are separate questions",
+      "finding": "The geometry work found that cycle consistency, gradients, self-similarity, support, and registration behavior could disagree. A uniform resampling policy did not solve every case.",
+      "lesson": "Keep multiple evidence witnesses and preserve their disagreements."
+    },
+    {
+      "title": "A perfect synthetic score can conceal input overlap",
+      "finding": "A T1F2 review invalidated the apparent generalization claim behind 576/576 because all 576 requested-target/text development inputs also occurred in training, despite disjoint synthetic family IDs.",
+      "lesson": "An independence check must follow the actual information used by the model."
+    },
+    {
+      "title": "An exact decomposition can falsify a repair hypothesis",
+      "finding": "In the frozen P2-A report-evidence diagnostic, positive-support activation appeared in 84/96 synthetic positives, but the oracle-gated state head called only 16/96 positive. Removing the small null contribution and renormalizing flipped none of the 68 positive-versus-unrelated error margins.",
+      "lesson": "The null term alone did not explain those errors; mathematical attribution narrowed the next hypothesis."
+    },
+    {
+      "title": "More visible support does not guarantee better discrimination",
+      "finding": "P21 increased potential direct grid coverage, yet its primary exposed-reference macro-AUC decreased from 0.525380 to 0.520739. Coverage, capacity, and receptive support changed together.",
+      "lesson": "Measure the downstream effect and avoid assigning a unique cause from a bundled intervention."
+    },
+    {
+      "title": "A training score is evidence about fitting",
+      "finding": "P22 reached 0.777671 TRAIN AUC, while shuffled-label TRAIN fits reached 0.761577. The later P23 outer score was 0.547118, with mixed target behavior.",
+      "lesson": "A strong fit needs a separate evaluation of generalization."
+    },
+    {
+      "title": "A useful experiment may reject the expected gain",
+      "finding": "D16 was technically complete and independently audited downstream, but Huber pretraining scored 0.566551 against the matched fresh control’s 0.578772. Its paired interval crossed zero.",
+      "lesson": "Preserve the unsuccessful primary result; it identifies what has not yet been demonstrated."
+    }
+  ],
+  "oai_endpoints": [
+    {
+      "Endpoint family": "Baker’s / menisci",
+      "November 7 status": "Candidates pending exact codebook and clinical-rule approval"
+    },
+    {
+      "Endpoint family": "ACL",
+      "November 7 status": "Pending codebook reconciliation"
+    },
+    {
+      "Endpoint family": "Effusion / synovitis",
+      "November 7 status": "Restricted proxy interpretation; not approved RSNA-equivalent labels"
+    },
+    {
+      "Endpoint family": "OA compartments / MCL / contusion / fracture",
+      "November 7 status": "No approved RSNA-equivalent endpoints"
+    },
+    {
+      "Endpoint family": "Exact reader-reviewed MRI series",
+      "November 7 status": "Unverified; knee–visit metadata linkage is the supported claim"
+    }
+  ],
+  "talk_route": [
+    {
+      "Time": "1 minute",
+      "Chapter": "Mission Control",
+      "Purpose": "Introduce the scientific question and the twelve-target task."
+    },
+    {
+      "Time": "2 minutes",
+      "Chapter": "The Research Story / How RAVEN Works",
+      "Purpose": "Explain why source identity, native geometry, and multiple series matter."
+    },
+    {
+      "Time": "4–5 minutes",
+      "Chapter": "The Mathematics",
+      "Purpose": "Demonstrate geometry, Haar information retention, and exact AUC calculation."
+    },
+    {
+      "Time": "1 minute",
+      "Chapter": "3D Evidence",
+      "Purpose": "Distinguish visible, withheld, and unsupported positions with the synthetic phantom."
+    },
+    {
+      "Time": "Optional 2–3 minutes",
+      "Chapter": "Volume Analysis",
+      "Purpose": "Run a live numerical analysis; distinguish image statistics and representation diagnostics from trained model predictions."
+    },
+    {
+      "Time": "3 minutes",
+      "Chapter": "Measured Results",
+      "Purpose": "Show R5 separately, then explain the matched D16 comparison and uncertainty."
+    },
+    {
+      "Time": "1–2 minutes",
+      "Chapter": "What We Learned / Research Frontier",
+      "Purpose": "State the contribution, the rejected hypotheses, and the unresolved validation problem."
+    }
+  ],
+  "sources": {
+    "C0": {
+      "short": "Founding charter",
+      "title": "RAVEN_System_Initialization_Charter_v0.1.docx",
+      "date": "6 Aug 2026",
+      "use": "Founding identity, mission, and observation-first architecture",
+      "library_file_id": "libfile_a8ebefa3d51c819197968e53bdfa193e"
+    },
+    "C1": {
+      "short": "Consolidated scientific charter",
+      "title": "RAVEN_Scientific_Architecture_and_Mission_Charter_v1.0.docx",
+      "date": "24 Sep 2026; later archived copy inspected",
+      "use": "Canonical offices, provider responsibilities, twelve-target contract",
+      "library_file_id": "libfile_30c848bccbb48191b983cd4ededba0a4"
+    },
+    "D1": {
+      "short": "Structural findings / DNA table",
+      "title": "RAVEN DNA table.txt; August structural-EDA conversation",
+      "date": "Aug–Sep 2026",
+      "use": "Data composition, physical geometry, registration and representation findings",
+      "library_file_id": "libfile_2292e2a66ba88191b1503be6f8f2e7e2"
+    },
+    "M1": {
+      "short": "Multiresolution readout blueprint",
+      "title": "REDESIGN_BLUEPRINT.md",
+      "date": "3 Oct 2026",
+      "use": "Fractional pooling, Haar transform, factorized interactions, prototype status",
+      "library_file_id": "libfile_a3380f6e53e08191b023af0dd6d0a3ef"
+    },
+    "M2": {
+      "short": "D10 source-learning design",
+      "title": "RAVEN R4 D10 source-observed learning design record",
+      "date": "21 Oct 2026",
+      "use": "Source-support and deliberate-withholding loss formulation",
+      "library_file_id": "libfile_f5e9507268f08191852c061e8668492c"
+    },
+    "M3": {
+      "short": "D15 executed pilot review",
+      "title": "RAVEN_R4_D15_RETURN_INDEPENDENT_REVIEW_20261022.md",
+      "date": "22 Oct 2026",
+      "use": "81 accepted steps, support accounting, no classification-head updates",
+      "library_file_id": "libfile_1f18260b1c5c8191a4c9118e15663722"
+    },
+    "M4": {
+      "short": "A2 precision calculus",
+      "title": "RAVEN_EVIDENCE_PRESERVING_PRECISION_CALCULUS_A2.md",
+      "date": "8 Oct 2026",
+      "use": "Evidence witnesses, joint polarity, normalized six-state proposal; SHADOW",
+      "library_file_id": "libfile_edab6ca532588191aacf689936b47059"
+    },
+    "M5": {
+      "short": "T1F2 input-overlap correction",
+      "title": "RAVEN_T1F2_P0R1_EMPIRICAL_REALISM_RECONCILIATION_20261007.md",
+      "date": "7 Oct 2026",
+      "use": "Correction of perfect synthetic generalization claim",
+      "library_file_id": "libfile_1cc2572dd48c819186b1148f4afa6626"
+    },
+    "M6": {
+      "short": "P2-A frozen-margin diagnostic",
+      "title": "RAVEN_T1F2_P2A_R1_INDEPENDENT_FORENSIC_REVIEW_20261008.md",
+      "date": "8 Oct 2026",
+      "use": "Positive-support and state-head discrepancy; null-mass repair falsification",
+      "library_file_id": "libfile_6a51068222d88191a1940c525fa3d91d"
+    },
+    "R1": {
+      "short": "Score-reporting guide",
+      "title": "RAVEN_Score_Reporting_Guide_20261030.md",
+      "date": "30 Oct 2026",
+      "use": "R5 public score, distinct evaluation identities, independent-test status",
+      "library_file_id": "libfile_9d411b438c088191a69d4e4e8f3a7747"
+    },
+    "R2": {
+      "short": "D16 return review",
+      "title": "RAVEN_R4_D16_RETURN_INDEPENDENT_REVIEW_20261022.md",
+      "date": "22 Oct 2026",
+      "use": "Matched treatments, exact endpoint order, bootstrap, scope and limitations",
+      "library_file_id": "libfile_78f546165af08191bcdc3959c726865b"
+    },
+    "R3": {
+      "short": "D16 scientific precommit",
+      "title": "RAVEN_R4_D16_SCIENTIFIC_PRECOMMIT_20261022.md",
+      "date": "22 Oct 2026",
+      "use": "Fixed features, readout, fitting controls, and evaluation design",
+      "library_file_id": "libfile_ff1e3c07fd708191980a776fa5ede25c"
+    },
+    "R9": {
+      "short": "D16 verified target comparison",
+      "title": "RAVEN_R4_D16_VERIFIED_TARGET_COMPARISON_20261022.json",
+      "date": "22 Oct 2026",
+      "use": "Complete twelve-target values and label supports; exact match to presentation CSV",
+      "library_file_id": "libfile_188bc64adde0819197bfc6168e0baccc"
+    },
+    "R4": {
+      "short": "P19 paired review",
+      "title": "RAVEN_P19_R1_Review.txt",
+      "date": "12 Oct 2026",
+      "use": "BCE versus ranking-loss experiment and endpoint-specific uncertainty",
+      "library_file_id": "libfile_5be7672351748191af92a40d023ac188"
+    },
+    "R5": {
+      "short": "P21 support experiment",
+      "title": "RAVEN_P21_R1_Completed_Experiment_Review.txt",
+      "date": "12 Oct 2026",
+      "use": "Input-support intervention and negative measured point estimate",
+      "library_file_id": "libfile_814b556ef40c819190a9db7c86f96f5d"
+    },
+    "R6": {
+      "short": "P22 training diagnostic",
+      "title": "RAVEN_P22_R1_Completed_Diagnostic_Review.txt",
+      "date": "12 Oct 2026",
+      "use": "Real and shuffled-label TRAIN fitting capacity",
+      "library_file_id": "libfile_96e0750e2c8481918f69dc65316a6aec"
+    },
+    "R7": {
+      "short": "P23 outer evaluation",
+      "title": "RAVEN_P23_R1_Completed_Outer_Evaluation_Review.txt",
+      "date": "12 Oct 2026",
+      "use": "Exposed outer results, target regressions, non-adoption",
+      "library_file_id": "libfile_69b625b511608191894396596fec9086"
+    },
+    "R8": {
+      "short": "Public research retrospective",
+      "title": "RAVEN_Public_Research_Report_20261030.pdf",
+      "date": "30 Oct 2026",
+      "use": "Technical execution scope and reconciled public research findings",
+      "library_file_id": "libfile_e07e92157f088191bc3d9b63b15e5425"
+    },
+    "O1": {
+      "short": "OAI endpoint protocol",
+      "title": "RAVEN_OAI_P4E_ENDPOINT_PROTOCOL_v0.1.0.md",
+      "date": "7 Nov 2026",
+      "use": "600-assessment descriptive feasibility, unapproved labels, provenance limits",
+      "library_file_id": "libfile_69d00640380c81918e3dcf0270922659"
+    },
+    "O2": {
+      "short": "November 5 execution messages",
+      "title": "Prior-chat user-pasted P3F and P4A execution outputs",
+      "date": "5 Nov 2026, 02:52:35Z and 05:07:24Z",
+      "use": "12/12 stacks, 913+4 instances, metadata-only 2/2 knee links and 12/12 MRI matches; conversation-retrieved evidence"
+    },
+    "A1": {
+      "short": "October progress archive",
+      "title": "Summarize RAVEN progress.pdf; P31 completion records",
+      "date": "Oct 2026",
+      "use": "Corpus decoding status and unresolved reconstruction/identity boundaries",
+      "library_file_id": "libfile_e6bdb7d267248191b5213c702272ff3a"
+    },
+    "S0": {
+      "short": "Earlier RAVEN showcase",
+      "title": "RAVEN_Public_Research_Showcase_v1.0.zip",
+      "date": "30 Oct 2026",
+      "use": "Recovered aggregate metrics, twelve-target CSV, and procedural phantom",
+      "library_file_id": "libfile_cddacb56f0c481918af287faf6f7558a"
+    },
+    "S1": {
+      "short": "CIOS presentation template",
+      "title": "CIOS_LINKEDIN_PUBLIC_STREAMLIT_v1.1.0.zip",
+      "date": "Recovered existing presentation",
+      "use": "Visual and navigation template requested by the user",
+      "library_file_id": "libfile_c7f5f192fdf881919b4b9d549a545288"
+    },
+    "X1": {
+      "short": "DICOM Image Plane Module",
+      "title": "DICOM PS3.3, C.7.6.2 — Image Plane Module",
+      "date": "Official standard, accessed for coordinate definitions",
+      "use": "Position, orientation, pixel spacing, and physical coordinate equation",
+      "url": "https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_C.7.6.2.html"
+    }
+  }
+}
