@@ -42,8 +42,8 @@
     },
     {
       "path": "app.py",
-      "bytes": 37714,
-      "sha256": "ac21009198b43d2f406e853660bcb8894ba8d3e03648924a68a5ffc37195cc69"
+      "bytes": 37690,
+      "sha256": "c615be242d0f70e19d87799be34771441eefdf3e56dec1a89d86ac41c7490bea"
     },
     {
       "path": "assets/style.html",

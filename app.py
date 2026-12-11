@@ -86,7 +86,7 @@ def badge(label, kind="blue"):
     st.markdown(f'<span class="pill {escape(kind)}">{escape(label)}</span>', unsafe_allow_html=True)
 
 
-def hero(title, description, kicker="MATHEMATICS CAPSTONE · PROJECT SIXTH SENSE"):
+def hero(title, description, kicker="PROJECT SIXTH SENSE"):
     st.markdown(
         f'<section class="hero"><div class="hero-kicker">{escape(kicker)}</div>'
         f'<h1>{escape(title)}</h1><p>{escape(description)}</p></section>',
