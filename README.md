@@ -67,7 +67,7 @@ The archive search indexed 2,408 RAVEN file records, including repeated versions
 
 ## Public deployment
 
-The app is publicly available at [raven-capstone.streamlit.app](https://raven-capstone.streamlit.app/). Its source is [zaychili07/RAVEN-Capstone](https://github.com/zaychili07/RAVEN-Capstone), branch **main**, with **app.py** as the entrypoint and **Python 3.13** configured on Streamlit Community Cloud. The separate private archive-extraction bundle is not part of the public repository.
+The app is publicly available at [raven-research-demo.streamlit.app](https://raven-research-demo.streamlit.app/). Its source is [zaychili07/RAVEN-Capstone](https://github.com/zaychili07/RAVEN-Capstone), branch **main**, with **app.py** as the entrypoint and **Python 3.13** configured on Streamlit Community Cloud. The separate private archive-extraction bundle is not part of the public repository.
 
 See the official guide: https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app
 

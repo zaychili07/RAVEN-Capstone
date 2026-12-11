@@ -55,6 +55,10 @@ The public app at https://raven-capstone.streamlit.app/ was inspected on **Decem
 
 This hosted check verifies the observed startup, pages and interactions. It is not a rerun of the 17-method automated suite under Python 3.13. No user or patient scans were uploaded, and no trained RAVEN inference or new model-performance evaluation was performed.
 
+## URL change — December 11, 2026
+
+The public app address changed to https://raven-research-demo.streamlit.app/, and its rendered homepage was verified at that address on **December 11, 2026 (America/New_York)**. The December 10 record above retains the address used at that time.
+
 ## Reproduce the checks
 
 From the extracted application folder, after installing requirements:

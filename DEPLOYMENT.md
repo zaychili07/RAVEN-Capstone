@@ -7,7 +7,7 @@ Use this deployment folder as the repository root. It includes the complete app 
 ## Deployment settings
 
 - Repository: https://github.com/zaychili07/RAVEN-Capstone
-- Public app: https://raven-capstone.streamlit.app/
+- Public app: https://raven-research-demo.streamlit.app/
 - Initial application commit: `5eaefdc8eeee084f5fafa9e395c888e35f1d6c01`.
 - Branch: main.
 - Entrypoint: app.py.

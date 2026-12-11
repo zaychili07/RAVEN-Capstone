@@ -27,13 +27,13 @@
     },
     {
       "path": "DEPLOYMENT.md",
-      "bytes": 1677,
-      "sha256": "7ff6c0db1ccd9f232eb36ef9b897829f40f03e2f9418ba3d723e43cb7645f1b1"
+      "bytes": 1682,
+      "sha256": "b75dd2cc3ff5f152e3dbff9b55e55774ef28509c30258d68ae9e0337b5c68bca"
     },
     {
       "path": "README.md",
-      "bytes": 6128,
-      "sha256": "892d094a9e5a8e235a6570b11d3955dfd492fa99e7a0155badd462754f14a9ed"
+      "bytes": 6138,
+      "sha256": "6fba3862f906af6529763d4f5bf49d8b22d0562596f7d270fcb0a8d4e7bf1209"
     },
     {
       "path": "RUN_LOCAL.ps1",
@@ -82,8 +82,8 @@
     },
     {
       "path": "docs/VERIFICATION.md",
-      "bytes": 6453,
-      "sha256": "e11db59d725fa4d507bd2af23ea1b11a0e078c1bdc1f8bd63aa3d2a0f021dd0f"
+      "bytes": 6737,
+      "sha256": "440475f503e1f18d7f1b5577d143d633b4d729b487195aefd9dbe8e35b3c6005"
     },
     {
       "path": "illustrations.py",
